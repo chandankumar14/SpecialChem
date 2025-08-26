@@ -1,0 +1,20 @@
+@"
+# Build output
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio working folder
+.vs/
+
+# Logs
+*.log
+
+# Publish outputs
+publish/
+"@ | Out-File -FilePath .gitignore -Encoding utf8
